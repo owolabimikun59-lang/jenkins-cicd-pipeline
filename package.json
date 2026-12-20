@@ -1,0 +1,11 @@
+{
+  "name": "jenkins-cicd-demo",
+  "version": "1.0.0",
+  "description": "Small Node.js app used to demonstrate a Jenkins CI/CD pipeline",
+  "main": "src/app.js",
+  "scripts": {
+    "build": "node scripts/build.js",
+    "test": "node --test"
+  },
+  "license": "MIT"
+}
