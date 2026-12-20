@@ -5,7 +5,7 @@ pipeline {
     environment {
         // Jenkins on macOS does not always inherit your shell PATH,
         // so add the usual Homebrew locations for node and npm.
-        PATH = "/opt/homebrew/bin:/usr/local/bin:${env.PATH}"
+        PATH = "/Users/mac/.nvm/versions/node/v20.20.2/bin:${env.PATH}:/opt/homebrew/bin:/usr/local/bin"
         STAGING_DIR = "${env.HOME}/jenkins-staging/jenkins-cicd-demo"
     }
 
